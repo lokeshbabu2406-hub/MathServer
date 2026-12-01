@@ -1,15 +1,15 @@
-# Ex.05 Design a Website for Server Side Processing
-## Date:
+# Ex.03 Surface Area of a Right Cylinder
+## Date:01/12/2026
 
 ## AIM:
  To design a website to calculate the power of a lamp filament in an incandescent bulb in the server side. 
 
 
 ## FORMULA:
-P = I<sup>2</sup>R
-<br> P --> Power (in watts)
-<br> I --> Intensity
-<br> R --> Resistance
+A = 2πRH + 2πR<sup>2</sup>
+<br> A --> Area  ( in m<sup>2</sup> )
+<br> H --> Height
+<br> R --> Radius
 
 ## DESIGN STEPS:
 
